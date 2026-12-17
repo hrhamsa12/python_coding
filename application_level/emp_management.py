@@ -5,5 +5,6 @@
 # 4. Delete Employee
 # 5. Display Employees
 # 6. Exit
-
+def add_emp(name):
+    
     
